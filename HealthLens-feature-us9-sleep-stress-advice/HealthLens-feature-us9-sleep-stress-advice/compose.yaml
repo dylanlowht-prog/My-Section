@@ -1,0 +1,11 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: healthlens
+      POSTGRES_PASSWORD: healthlens
+      POSTGRES_DB: healthlens
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["healthlens_data:/var/lib/postgresql/data"]
+volumes:
+  healthlens_data:
